@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hooklib": { "type": "http", "url": "https://hooklib.com/mcp" }
+  }
+}
