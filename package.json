@@ -1,0 +1,53 @@
+{
+  "name": "hooklib-mcp",
+  "version": "1.0.0",
+  "description": "Hooklib MCP stdio bridge & CLI for AI agents — short-video hooks, trends, breakdowns, and swipe file",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "hooklib-mcp": "./bin/hooklib-mcp.js",
+    "hooklib": "./bin/hooklib.js"
+  },
+  "main": "./src/client.js",
+  "exports": {
+    ".": "./src/client.js",
+    "./bridge": "./src/bridge.js",
+    "./cli": "./src/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    ".mcp.json",
+    "icon.png"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hooklib",
+    "cli",
+    "ai-agents",
+    "tiktok",
+    "reels",
+    "youtube-shorts",
+    "hooks",
+    "video-marketing"
+  ],
+  "homepage": "https://hooklib.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zdeadex/hooklib-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zdeadex/hooklib-mcp/issues"
+  },
+  "mcpName": "com.hooklib/hooklib"
+}

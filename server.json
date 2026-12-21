@@ -5,10 +5,33 @@
   "description": "Short-video swipe file: save TikToks/Reels/Shorts, find proven hooks, trends, scripts, AI video.",
   "version": "1.0.0",
   "websiteUrl": "https://hooklib.com",
+  "repository": {
+    "url": "https://github.com/zdeadex/hooklib-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://hooklib.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "hooklib-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "HOOKLIB_API_KEY",
+          "description": "Hooklib API key (hk_...) from https://hooklib.com/app/settings",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
